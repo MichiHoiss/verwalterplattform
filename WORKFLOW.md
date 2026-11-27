@@ -1,10 +1,10 @@
 # Arbeitsweise: Wie die Plattform entsteht
 
-Stand 27.11.2026. Ziel: Du sagst, was du willst. Claude baut es auf dem Laptop daheim. Du siehst das Ergebnis als klickbare Vorschau mit Bildern und gibst frei. Alles Technische dazwischen läuft automatisch.
+Stand 27.11.2026. Ziel: Du sagst, was du willst. Claude baut es auf diesem PC (Werkstatt) und in der Cloud. Du siehst das Ergebnis als klickbare Vorschau mit Bildern und gibst frei. Alles Technische dazwischen läuft automatisch.
 
 ```
 Auftrag (Satz im Chat oder GitHub-Issue)
-   → Claude baut auf dem Laptop, eigener Zweig
+   → Claude baut auf dem PC bzw. in der Cloud, eigener Zweig
    → automatische Prüfungen (Tests, Klicktests, Bildvergleich)
    → Vorschau-Adresse + Vorher/Nachher-Bilder
    → du: „passt“ oder Kommentar
@@ -12,8 +12,9 @@ Auftrag (Satz im Chat oder GitHub-Issue)
 ```
 
 ## 1. Leitstand und Werkstatt
-- **Laptop daheim (Werkstatt):** läuft dauerhaft, führt alle Sitzungen aus, baut und testet.
-- **Rechner auf Arbeit und Handy (Leitstand):** über Remote Control Aufträge geben, Fragen beantworten, Ergebnisse ansehen. Die Claude-App auf dem Handy meldet, wenn etwas fertig ist oder eine Entscheidung braucht.
+- **Dieser PC (Werkstatt):** Firmen-Windows-Server, läuft dauerhaft mit offener Claude-App, führt alle Sitzungen aus, pflegt Unterlagen und Prototyp. Node.js ist hier gesperrt, deshalb laufen Bau und Tests der echten Plattform in GitHub Actions und Claude-Cloud-Sitzungen.
+- **Nach einem Neustart** (z. B. Windows-Updates) einmal per Remotedesktop anmelden und die Claude-App öffnen. Remotedesktop immer nur trennen (X), nie abmelden.
+- **iPad (Leitstand):** über Remote Control Aufträge geben, Fragen beantworten, Ergebnisse ansehen. Die Claude-App auf dem iPad meldet, wenn etwas fertig ist oder eine Entscheidung braucht.
 - Bis zu drei unabhängige Aufträge laufen gleichzeitig, jeder in seiner eigenen Sitzung und auf seinem eigenen Zweig.
 
 ## 2. GitHub ist das Rückgrat
@@ -21,10 +22,10 @@ Auftrag (Satz im Chat oder GitHub-Issue)
 - **Pull Request je Auftrag:** Er enthält eine Beschreibung in einfachen Worten, was sich für den Nutzer ändert, dazu Vorher/Nachher-Bilder der betroffenen Ansichten.
 - **Automatische Prüfungen (GitHub Actions)** bei jedem Pull Request: Typprüfung, Tests, Bau, Klicktests im Browser (Playwright) mit Bildschirmfotos. In den Hauptstand kommt nur, was grün ist.
 - **Auto-Fix:** Die Claude-App überwacht offene Pull Requests und behebt fehlgeschlagene Prüfungen und Kommentare selbst.
-- **Reserve:** Ist der Laptop aus, kann Claude über die Claude-GitHub-App in der Cloud weiterarbeiten.
+- **Reserve:** Ist der PC aus, kann Claude über die Claude-GitHub-App in der Cloud weiterarbeiten.
 
 ## 3. Vorschau zum Anklicken
-- Jeder Pull Request bekommt eine eigene **Test-Adresse** mit Beispieldaten und eigener Datenbank, gehostet in Frankfurt. Du klickst auf Arbeit oder am Handy durch, ohne etwas zu installieren.
+- Jeder Pull Request bekommt eine eigene **Test-Adresse** mit Beispieldaten und eigener Datenbank, gehostet in Frankfurt. Du klickst am iPad oder am PC durch, ohne etwas zu installieren.
 - Der Hauptstand läuft dauerhaft unter einer festen Test-Adresse. Das ist die „aktuelle Version“, die du jederzeit zeigen kannst.
 - Kollegen (z. B. Teamleitungen) testen mit eigener Anmeldung mit. Die Test-Adressen sind deshalb nicht offen im Netz, sondern nur mit Login erreichbar. Rückmeldungen gehen direkt in der Vorschau über einen Knopf „Rückmeldung“ ein und landen als Issue im Auftragsbuch.
 
@@ -50,7 +51,7 @@ Echte Kundendaten bleiben außerhalb all dieser Werkzeuge, bis Datenschutz und A
 - Kollegen dürfen Vorschauen testen und kommentieren.
 
 ## 6. Tagesrhythmus
-- **07:00 Morgenbericht** (geplanter Auftrag auf dem Laptop, kommt aufs Handy): Was ist fertig (mit Vorschau-Links), welche Ja/Nein-Fragen sind offen, was ist für heute geplant.
+- **07:00 Morgenbericht** (geplanter Auftrag auf dem PC, kommt aufs iPad): Was ist fertig (mit Vorschau-Links), welche Ja/Nein-Fragen sind offen, was ist für heute geplant.
 - **Tagsüber:** Aufträge als kurze Sätze. Fragen kommen gesammelt und nummeriert.
 - **Abends die Nachtschicht:** Größere Arbeiten laufen über Nacht, zum Beispiel Tests ausbauen, Umbauten, Domus-Import mit Beispieldateien.
 - **Freitag Wochenstand:** Demo-Link, Abgleich mit dem Fahrplan, was nächste Woche kommt.
