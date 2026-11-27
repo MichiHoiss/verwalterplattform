@@ -26,6 +26,7 @@ Auftrag (Satz im Chat oder GitHub-Issue)
 ## 3. Vorschau zum Anklicken
 - Jeder Pull Request bekommt eine eigene **Test-Adresse** mit Beispieldaten und eigener Datenbank, gehostet in Frankfurt. Du klickst auf Arbeit oder am Handy durch, ohne etwas zu installieren.
 - Der Hauptstand läuft dauerhaft unter einer festen Test-Adresse. Das ist die „aktuelle Version“, die du jederzeit zeigen kannst.
+- Kollegen (z. B. Teamleitungen) testen mit eigener Anmeldung mit. Die Test-Adressen sind deshalb nicht offen im Netz, sondern nur mit Login erreichbar. Rückmeldungen gehen direkt in der Vorschau über einen Knopf „Rückmeldung“ ein und landen als Issue im Auftragsbuch.
 
 ## 4. Qualität ohne Mehraufwand für dich
 - Nach jeder Änderung wird automatisch formatiert und geprüft (Hooks in Claude Code).
@@ -42,6 +43,11 @@ Auftrag (Satz im Chat oder GitHub-Issue)
 | Bewusst nicht | Linear, Jira, Notion, Asana | GitHub-Issues reichen. Ein Werkzeug weniger heißt weniger Pflege |
 
 Echte Kundendaten bleiben außerhalb all dieser Werkzeuge, bis Datenschutz und AVV geklärt sind. Der Betrieb mit echten Daten läuft später auf deutschem Hosting (T8).
+
+## Rahmen (Antworten vom 27.11.2026)
+- Budget für Testumgebung und Werkzeuge: bis ca. 50 € im Monat freigegeben.
+- Claude-Abo mit hohem Kontingent (Max) vorhanden, Dauerbetrieb über Nacht ist möglich.
+- Kollegen dürfen Vorschauen testen und kommentieren.
 
 ## 6. Tagesrhythmus
 - **07:00 Morgenbericht** (geplanter Auftrag auf dem Laptop, kommt aufs Handy): Was ist fertig (mit Vorschau-Links), welche Ja/Nein-Fragen sind offen, was ist für heute geplant.
