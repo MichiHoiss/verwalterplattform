@@ -14,6 +14,7 @@ Projekt: KI-Plattform für Hausverwaltungen (siehe README.md, FAHRPLAN.md). Star
 - **Rechner auf Arbeit** steuert per Remote Control und darf ebenfalls am Projekt arbeiten. Dort ist Node.js per Firmenrichtlinie gesperrt. Die Richtlinie wird nicht umgangen.
 - Dieses GitHub-Repository ist die einzige gültige Ablage. Vor dem Arbeiten `git pull`, nach jedem abgeschlossenen Schritt committen und pushen, damit beide Rechner denselben Stand haben.
 - Größere, unabhängige Aufgaben jeweils in einer eigenen Sitzung auf einem eigenen Zweig.
+- Ablauf, Konnektoren und Tagesrhythmus stehen in WORKFLOW.md: Auftrag als Issue, Pull Request je Auftrag mit Beschreibung in einfachen Worten und Vorher/Nachher-Bildern, nie direkt in main.
 
 ## Daten
 - **Nur Beispieldaten.** Keine echten Mieter-, Eigentümer- oder Domus-Daten in dieses Repository und nicht auf den Laptop daheim, bis Datenschutz und AVV mit dem KI-Anbieter geklärt sind.
